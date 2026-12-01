@@ -42,6 +42,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Quiz de Especialidade",
               "desc": "Descubra qual especialidade combina com você",
               "url": "https://quiz-inspirar.vercel.app",
@@ -227,6 +258,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Balneário Camboriú (SC)",
@@ -422,6 +484,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Bauru (SP)",
@@ -652,6 +745,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Belém (PA)",
               "url": "https://www.inspirar.com.br/pa-belem/",
@@ -866,6 +990,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Belo Horizonte (MG)",
               "url": "https://www.inspirar.com.br/mg-belo-horizonte/",
@@ -1065,6 +1220,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Blumenau (SC)",
               "url": "https://www.inspirar.com.br/sc-blumenau/",
@@ -1257,6 +1443,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Brasília (DF)",
@@ -1473,6 +1690,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Campinas (SP)",
@@ -1701,6 +1949,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Campo Grande (MS)",
               "url": "https://www.inspirar.com.br/ms-campo-grande/",
@@ -1901,6 +2180,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Cuiabá (MT)",
@@ -2176,6 +2486,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Curitiba (PR)",
               "url": "https://www.inspirar.com.br/pr-curitiba/",
@@ -2450,6 +2791,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Dourados (MS)",
               "url": "https://www.inspirar.com.br/ms-dourados-3/",
@@ -2662,6 +3034,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Florianópolis (SC)",
               "url": "https://www.inspirar.com.br/sc-florianopolis/",
@@ -2855,6 +3258,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Fortaleza (CE)",
@@ -3060,6 +3494,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Goiânia (GO)",
               "url": "https://www.inspirar.com.br/go-goiania/",
@@ -3258,6 +3723,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Guarulhos (SP)",
@@ -3524,6 +4020,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Ipatinga (MG)",
               "url": "https://www.inspirar.com.br/mg-ipatinga/",
@@ -3710,6 +4237,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Joinville (SC)",
@@ -3905,6 +4463,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Londrina (PR)",
               "url": "https://www.inspirar.com.br/pr-londrina/",
@@ -4093,6 +4682,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Luanda (AO)",
               "url": "https://www.inspirar.com.br/ao-luanda/",
@@ -4186,6 +4806,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Maceió (AL)",
@@ -4347,6 +4998,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Parauapebas (PA)",
@@ -4521,6 +5203,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Porto Alegre (RS)",
@@ -4716,6 +5429,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Porto Velho (RO)",
               "url": "https://www.inspirar.com.br/ro-porto-velho/",
@@ -4886,6 +5630,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Ribeirão Preto (SP)",
@@ -5106,6 +5881,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Rio de Janeiro (RJ)",
@@ -5341,6 +6147,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Salvador (BA)",
               "url": "https://www.inspirar.com.br/ba-salvador-slim/",
@@ -5501,6 +6338,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Santo André (SP)",
@@ -5682,6 +6550,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Santos (SP)",
               "url": "https://www.inspirar.com.br/sp-sao-paulo-santos/",
@@ -5842,6 +6741,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar São José do Rio Preto (SP)",
@@ -6006,6 +6936,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar São José dos Campos (SP)",
@@ -6201,6 +7162,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar São Luís (MA)",
@@ -6470,6 +7462,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar São Paulo - Borba Gato (SP)",
               "url": "https://www.inspirar.com.br/sp-sao-paulo-borba-gato/",
@@ -6692,6 +7715,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar São Paulo - Vila Mariana (SP)",
               "url": "https://www.inspirar.com.br/sp-sao-paulo-vila-mariana/",
@@ -6901,6 +7955,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Sorocaba (SP)",
               "url": "https://www.inspirar.com.br/sp-sorocaba/",
@@ -7078,6 +8163,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Teresina (PI)",
@@ -7265,6 +8381,37 @@
           "icon": "globe",
           "items": [
             {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Uberlândia (MG)",
               "url": "https://www.inspirar.com.br/mg-uberlandia/",
@@ -7451,6 +8598,37 @@
           "title": "Portal Oficial",
           "icon": "globe",
           "items": [
+            {
+              "title": "Live 30 anos Inspirar",
+              "desc": "Inscreva-se na live de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Live",
+              "badge": "Inscrições abertas",
+              "endDate": "2026-12-08T23:59:59-03:00"
+            },
+            {
+              "title": "Inspirar Day",
+              "desc": "Campanha de 30 anos da Faculdade Inspirar",
+              "url": "https://inspirar-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "orange",
+              "tag": "Campanha",
+              "badge": "30 anos",
+              "startDate": "2026-12-09T00:00:00-03:00",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
+            {
+              "title": "Quiz Vocacional",
+              "desc": "Descubra qual especialidade combina com você",
+              "url": "https://inspirar-quiz-30-anos.vercel.app",
+              "icon": "globe",
+              "accent": "cyan",
+              "tag": "Quiz",
+              "badge": "Novo",
+              "endDate": "2027-02-28T23:59:59-03:00"
+            },
             {
               "title": "Confira Nossas Pós-Graduações Disponíveis",
               "desc": "Inscrições abertas para cursos e especializações presenciais e digitais na Inspirar Vitória (ES)",
