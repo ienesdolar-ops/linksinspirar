@@ -7567,6 +7567,15 @@
           "icon": "calendar",
           "items": [
             {
+              "title": "Summit Ortho & Sports — Fisioterapia Ortopédica e Esportiva",
+              "desc": "Presencial • 27/02 às 8h30 • Inspirar Borba Gato.",
+              "url": "https://www.sympla.com.br/evento/summit-ortho-sports-fisioterapia-ortopedica-e-esportiva-inspirar-borba-gato/3685731",
+              "icon": "heart",
+              "accent": "purple",
+              "banner": "https://images.sympla.com.br/6b241638d0b7d-lg.png",
+              "endDate": "2027-02-27T12:00:00-03:00"
+            },
+            {
               "title": "Evolução Intensiva — Umidificação e Aquecimento dos Gases em Suporte Ventilatório",
               "desc": "Online • 16/12 às 19h • Com a Dra. Camila Máximo.",
               "url": "https://www.sympla.com.br/evento-online/evolucao-intensiva-umidificacao-e-aquecimento-dos-gases-em-suporte-ventilatorio/3677249",
